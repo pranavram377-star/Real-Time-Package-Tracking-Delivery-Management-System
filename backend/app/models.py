@@ -3,6 +3,10 @@ from sqlalchemy import String, Float, DateTime, Integer, Text
 from sqlalchemy.orm import Mapped, mapped_column
 from .database import Base
 
+
+
+
+
 class Package(Base):
     __tablename__ = "packages"
 
