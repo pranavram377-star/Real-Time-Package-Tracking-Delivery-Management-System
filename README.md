@@ -56,3 +56,16 @@ For a physical phone, change `API_URL` and `WS_URL` in `mobile/App.tsx` to the I
 - `WS /ws/packages/{tracking_number}`
 
 This repository is intentionally structured as a portfolio-ready working model. Production deployments should add real authentication, authorization, secure secrets, migrations, background workers, monitoring and cloud deployment configuration.
+
+## Package Tracking Features
+
+- Real-time package status tracking
+- Package creation and tracking number generation
+- Delivery status management
+- Tracking event history
+- WebSocket-based live updates
+- Redis caching for tracking data
+- PostgreSQL persistence
+- Next.js web dashboard
+- React Native delivery agent application
+- FastAPI REST API
