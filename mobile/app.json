@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "PackageTrack Agent",
+    "slug": "package-track-agent",
+    "version": "1.0.0",
+    "orientation": "portrait"
+  }
+}
